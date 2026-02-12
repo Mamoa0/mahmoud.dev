@@ -48,7 +48,7 @@ const HeroImage = ({ mousePosition }: HeroImageProps) => {
         style={{ animationDelay: '1.5s' }}
       >
         <Briefcase size={18} className="text-teal-500" />
-        <span className="font-medium">1+ Years Exp</span>
+        <span className="font-medium">{new Date().getFullYear() - 2024}+ Years Exp</span>
       </div>
     </div>
   );
